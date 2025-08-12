@@ -1,0 +1,212 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('imagem/fundo.jpg'); /* Troque pelo caminho da sua imagem */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+header.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ADD8E6;
+    padding: 15px 290px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.titulo {
+    font-size: 2em;
+    color: #222;
+    margin: 0;
+    user-select: none;
+}
+
+/* Container dos botões ordenar + adicionar */
+.controles {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Botão + */
+.btn-add {
+    font-size: 1.8em;
+    line-height: 1;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background-color: #4caf50;
+    gap: 50px;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    user-select: none;
+}
+
+.btn-add:hover {
+    background-color: #45a049;
+}
+
+/* Dropdown container */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* Botão do dropdown */
+.dropbtn {
+    font-size: 1em;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #2196f3;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    user-select: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.dropbtn:hover {
+    background-color: #1976d2;
+}
+
+/* Seta */
+.seta {
+    font-size: 0.7em;
+}
+
+/* Conteúdo do dropdown (inicialmente escondido) */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    border-radius: 6px;
+    z-index: 1001;
+    user-select: none;
+}
+
+/* Itens do dropdown */
+.dropdown-content a {
+    color: #333;
+    padding: 10px 16px;
+    text-decoration: none;
+    display: block;
+    transition: background-color 0.2s ease;
+}
+
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+
+/* Mostrar dropdown ao adicionar classe active */
+.dropdown-content.show {
+    display: block;
+}
+
+/* Formulário de adicionar recado */
+.form-add {
+    max-width: 1000px;
+    margin: 15px auto 30px;
+    padding: 15px 20px;
+    background-color: rgba(255 255 255 / 0.95);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-add input,
+.form-add textarea {
+    font-size: 1em;
+    padding: 10px;
+    border: 1.5px solid #ccc;
+    border-radius: 6px;
+    resize: vertical;
+}
+
+.form-add input:focus,
+.form-add textarea:focus {
+    outline: none;
+    border-color: #4caf50;
+    box-shadow: 0 0 5px #4caf50;
+}
+
+.form-add button {
+    align-self: flex-start;
+    padding: 10px 25px;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+    user-select: none;
+}
+
+.form-add button:hover {
+    background-color: #388e3c;
+}
+
+/* Oculta o formulário */
+.oculto {
+    display: none;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+#recados-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.recado-card {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    padding: 20px;
+    transition: transform 0.2s ease;
+    word-break: break-word;
+    color: #222;
+}
+
+.recado-card:hover {
+    transform: translateY(-5px);
+}
+
+.recado-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+    color: #222;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+    padding-bottom: 5px;
+}
+
+.recado-card p {
+    margin-top: 10px;
+    color: #222;
+    font-size: 1em;
+    line-height: 1.5;
+}

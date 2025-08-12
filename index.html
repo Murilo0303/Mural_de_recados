@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mural de Recados</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="topo">
+        <h1 class="titulo">𝓜𝓾𝓻𝓪𝓵 𝓭𝓮 𝓡𝓮𝓬𝓪𝓭𝓸𝓼</h1>
+        <div class="controles">
+            <div class="dropdown">
+                <button id="btn-ordenar" class="dropbtn">
+                    𝑶𝒓𝒅𝒆𝒏𝒂𝒓 𝒑𝒐𝒓 𝑨𝒖𝒕𝒐𝒓
+                    <span class="seta">&#9662;</span>
+                </button>
+                <div id="dropdown-content" class="dropdown-content">
+                    <a href="#" data-ordenacao="autor">𝑶𝒓𝒅𝒆𝒏𝒂𝒓 𝒑𝒐𝒓 𝑨𝒖𝒕𝒐𝒓</a>
+                    <a href="#" data-ordenacao="data">𝑶𝒓𝒅𝒆𝒏𝒂𝒓 𝒑𝒐𝒓 𝑫𝒂𝒕𝒂</a>
+                </div>
+            </div>
+            <button id="btn-add" title="Adicionar recado" class="btn-add">+</button>
+        </div>
+    </header>
+
+    <!-- Formulário para adicionar recado, inicialmente oculto -->
+    <div id="form-add" class="form-add oculto">
+        <input type="text" id="input-autor" placeholder="Nome do Autor" />
+        <textarea id="input-recado" placeholder="Escreva seu recado aqui..." rows="3"></textarea>
+        <button id="btn-publicar">Publicar</button>
+    </div>
+
+    <main class="container">
+        <div id="recados-container"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
