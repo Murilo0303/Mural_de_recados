@@ -2,7 +2,7 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    background-image: url('imagem/fundo.jpg'); /* Troque pelo caminho da sua imagem */
+    background-image: url('imagem/fundo.jpg'); 
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -28,7 +28,6 @@ header.topo {
     user-select: none;
 }
 
-/* Container dos botões ordenar + adicionar */
 .controles {
     display: flex;
     align-items: center;
@@ -55,7 +54,6 @@ header.topo {
     background-color: #45a049;
 }
 
-/* Dropdown container */
 .dropdown {
     position: relative;
     display: inline-block;
@@ -81,12 +79,10 @@ header.topo {
     background-color: #1976d2;
 }
 
-/* Seta */
 .seta {
     font-size: 0.7em;
 }
 
-/* Conteúdo do dropdown (inicialmente escondido) */
 .dropdown-content {
     display: none;
     position: absolute;
@@ -99,7 +95,6 @@ header.topo {
     user-select: none;
 }
 
-/* Itens do dropdown */
 .dropdown-content a {
     color: #333;
     padding: 10px 16px;
@@ -112,12 +107,10 @@ header.topo {
     background-color: #f1f1f1;
 }
 
-/* Mostrar dropdown ao adicionar classe active */
 .dropdown-content.show {
     display: block;
 }
 
-/* Formulário de adicionar recado */
 .form-add {
     max-width: 1000px;
     margin: 15px auto 30px;
@@ -163,7 +156,6 @@ header.topo {
     background-color: #388e3c;
 }
 
-/* Oculta o formulário */
 .oculto {
     display: none;
 }

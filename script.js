@@ -39,7 +39,6 @@ function ordenarEExibir(recados) {
         });
     } else {
         recados.sort((a, b) => {
-            // CORREÇÃO: Usando 'createdAt' para obter a data correta da API
             const dataA = new Date(a.createdAt);
             const dataB = new Date(b.createdAt);
             return dataB - dataA;
@@ -70,7 +69,6 @@ function displayRecados(recados) {
         autor.textContent = recado.author || "Autor desconhecido";
 
         const dataCriacao = document.createElement("span");
-        // CORREÇÃO: Usando 'createdAt' para obter a data correta da API
         if (recado.createdAt) {
             const data = new Date(recado.createdAt);
             const dia = String(data.getDate()).padStart(2, '0');
@@ -95,7 +93,6 @@ function displayRecados(recados) {
     });
 }
 
-// Abre ou fecha o formulário para adicionar recado
 function toggleFormAdd() {
     const form = document.getElementById("form-add");
     form.classList.toggle("oculto");
@@ -109,7 +106,6 @@ async function publicarRecado() {
     const novoRecado = {
         author: inputAutor.value.trim(),
         message: inputRecado.value.trim(),
-        // CORREÇÃO: Usando 'createdAt' para o campo de data
         createdAt: new Date().toISOString()
     };
 
@@ -151,7 +147,6 @@ async function publicarRecado() {
 document.addEventListener("DOMContentLoaded", () => {
     fetchRecados();
 
-    // Dropdown ordenar
     const btnOrdenar = document.getElementById("btn-ordenar");
     const dropdown = document.getElementById("dropdown-content");
 
